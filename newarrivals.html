@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D.Desirable</title>
+    <link rel="icon" href="img/photo.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+    <style>
+        /* Base */
+        * { box-sizing: border-box; }
+        body { margin: 0; }
+        img { max-width: 100%; height: auto; display: block; }
+
+        /* Product grid */
+        .images { display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 16px; align-items: start; }
+        .gallery { position: relative; }
+        .bview { margin-top: 8px; }
+        .text, .text1 { text-align: center; }
+
+        /* Videos responsive container */
+        .video12 { display: grid; grid-template-columns: 1fr; gap: 16px; padding: 12px; }
+        .video12 iframe { width: 100%; aspect-ratio: 16 / 9; height: auto; }
+
+        /* Footer */
+        .foot { display: grid; grid-template-columns: 1fr; gap: 8px; padding: 12px; }
+        .foot .bleft, .foot .bright { display: grid; gap: 4px; }
+        .footlogo { display: flex; justify-content: center; }
+        .footlogo img { width: 72px; height: 72px; }
+
+        /* Headings */
+        .head1, .head2 { text-align: center; margin: 12px 0; font-size: clamp(20px, 5vw, 32px); }
+
+        /* Buttons */
+        .bview .button { display: inline-block; padding: 6px 12px; }
+
+        /* Medium screens */
+        @media (min-width: 600px) {
+            .images { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .video12 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .foot { grid-template-columns: 160px 1fr; align-items: start; }
+            .logopng img { width: 80px; height: 80px; }
+        }
+
+        /* Large screens */
+        @media (min-width: 900px) {
+            .images { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+            .header { padding: 12px 24px; }
+            /* .video12 iframe { height: 315px; } */
+            .footlogo img { width: 100px; height: 100px; }
+        }
+
+        /* Small screens navigation moved to style.css */
+    </style>
+</head>
+<body>
+    <div class="header">
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="newarrivals.html">New Arrivals</a></li>
+            <li class="collect">
+                <a href="collection.html" class="collectbtn" >Collections</a>
+                    <div class="collect-content">
+                        <a href="pants.html">Pants</a>
+                        <a href="hoodie.html">Hoodies</a>
+                        <a href="essential.html">Essential</a>
+                        <a href="tshirts.html">T-Shirts</a>
+                        <a href="accessories.html">Accessories</a>
+                        <a href="outerwear.html">Outerwear</a>
+                    </div>
+            </li>
+        </ul>
+
+        <div class="logopng">
+            <img src="img/photo.jpg" width="100px" height="100px">
+        </div>
+
+        <div class="on">
+            <a id="authSignInLink" href="person.html"><span class="material-symbols-outlined">
+            person</span></a>
+            <span id="authGreeting" style="display:none; margin-right:8px;">Hi, <b><span id="authUserName"></span></b></span>
+            <button id="authSignOut" style="display:none; margin-right:8px;">Sign out</button>
+            <a href="search.html"><span class="material-symbols-outlined">
+            search</span></a>
+            <a href="shopingbag.html"><span class="material-symbols-outlined">
+            shopping_bag</span></a>
+        </div>
+    </div>
+
+
+    <h1 class="head1"><i>NEW ARRIVALS</i></h1>
+
+    <div class="images">
+        <div>
+            <div class="gallery">
+                <img id="myImg" src="img/photo1.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg').onmouseover = function() {bigImg()};
+                document.getElementById('myImg').onmouseout = function() {normalImg()};
+
+                function bigImg() {
+                document.getElementById('myImg').style.width='300px';
+                document.getElementById('myImg').style.height='300px';
+                document.getElementById('myImg').src='img/photo2.jpg';
+            }
+                function normalImg() {
+                document.getElementById('myImg').style.width='300px';
+                document.getElementById('myImg').style.height='300px';
+                document.getElementById('myImg').src='img/photo1.jpg';
+            }
+            </script>
+             <button class="bview"><a class="button" href="view.html"><b>View</b></a></button>
+            </div>
+            <div class="text">CHUNKY-RIBBED CORDUROY WORKWEAR JACKET WHITE</div>
+            <div class="text1">$163.00</div>
+        </div>
+
+
+        <div>
+            <div class="gallery">
+                <img id="myImg1" src="img/photo3.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg1').onmouseover = function() {bigImg1()};
+                document.getElementById('myImg1').onmouseout = function() {normalImg1()};
+
+                function bigImg1() {
+                document.getElementById('myImg1').style.width='300px';
+                document.getElementById('myImg1').style.height='300px';
+                document.getElementById('myImg1').src='img/photo4.jpg';
+            }
+                function normalImg1() {
+                document.getElementById('myImg1').style.width='300px';
+                document.getElementById('myImg1').style.height='300px';
+                document.getElementById('myImg1').src='img/photo3.jpg';
+            }
+            </script>
+            <button class="bview"><a class="button" href="view2.html"><b>View</b></a></button>
+            </div>
+            <div class="text">ROSY GLOW VINTAGE-STYLE HOODIE RED</div>
+            <div class="text1">$168.00</div>
+        </div>
+
+
+        <div>
+            <div class="gallery">
+                <img id="myImg2" src="img/photo5.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg2').onmouseover = function() {bigImg2()};
+                document.getElementById('myImg2').onmouseout = function() {normalImg2()};
+
+                function bigImg2() {
+                document.getElementById('myImg2').style.width='300px';
+                document.getElementById('myImg2').style.height='300px';
+                document.getElementById('myImg2').src='img/photo6.jpg';
+            }
+                function normalImg2() {
+                document.getElementById('myImg2').style.width='300px';
+                document.getElementById('myImg2').style.height='300px';
+                document.getElementById('myImg2').src='img/photo5.jpg';
+            }
+            </script>
+            <button class="bview"><a class="button" href="view3.html"><b>View</b></a></button>
+            </div>
+            <div class="text">WEST COAST LA - DENIM BIG EMBROIDERY HOODIE BLACK</div>
+            <div class="text1">$144.00</div>
+        </div>
+
+
+        <div>
+            <div class="gallery">
+                <img id="myImg3" src="img/photo7.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg3').onmouseover = function() {bigImg3()};
+                document.getElementById('myImg3').onmouseout = function() {normalImg3()};
+
+                function bigImg3() {
+                document.getElementById('myImg3').style.width='300px';
+                document.getElementById('myImg3').style.height='300px';
+                document.getElementById('myImg3').src='img/photo8.jpg';
+            }
+                function normalImg3() {
+                document.getElementById('myImg3').style.width='300px';
+                document.getElementById('myImg3').style.height='300px';
+                document.getElementById('myImg3').src='img/photo7.jpg';
+            }
+            </script>
+            <button class="bview"><a class="button" href="view4.html"><b>View</b></a></button>
+            </div>
+            <div class="text">WHITE-BLACK LOGO PATCHWORK HOODIE</div>
+            <div class="text1">$142.00</div>
+        </div>
+
+
+        <div>
+            <div class="gallery">
+                <img id="myImg4" src="img/photo9.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg4').onmouseover = function() {bigImg4()};
+                document.getElementById('myImg4').onmouseout = function() {normalImg4()};
+
+                function bigImg4() {
+                document.getElementById('myImg4').style.width='300px';
+                document.getElementById('myImg4').style.height='300px';
+                document.getElementById('myImg4').src='img/photo10.jpg';
+            }
+                function normalImg4() {
+                document.getElementById('myImg4').style.width='300px';
+                document.getElementById('myImg4').style.height='300px';
+                document.getElementById('myImg4').src='img/photo9.jpg';
+            }
+            </script>
+            <button class="bview"><a class="button" href="view5.html"><b>View</b></a></button>
+            </div>
+            <div class="text">CHUNKY-RIBBED CORDUROY WORKWEAR JACKET GREEN</div>
+            <div class="text1">$163.00</div>
+        </div>
+
+
+        <div>
+            <div class="gallery">
+                <img id="myImg5" src="img/photo11.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg5').onmouseover = function() {bigImg5()};
+                document.getElementById('myImg5').onmouseout = function() {normalImg5()};
+
+                function bigImg5() {
+                document.getElementById('myImg5').style.width='300px';
+                document.getElementById('myImg5').style.height='300px';
+                document.getElementById('myImg5').src='img/photo12.jpg';
+            }
+                function normalImg5() {
+                document.getElementById('myImg5').style.width='300px';
+                document.getElementById('myImg5').style.height='300px';
+                document.getElementById('myImg5').src='img/photo11.jpg';
+            }
+            </script>
+             <button class="bview"><a class="button" href="view6.html"><b>View</b></a></button>
+            </div>
+            <div class="text">'D.DESIRABLE' LOGO HOODIE LIGHT PURPLE</div>
+            <div class="text1">$129.00</div>
+        </div>
+
+
+        <div>
+            <div class="gallery">
+                <img id="myImg6" src="img/photo13.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg6').onmouseover = function() {bigImg6()};
+                document.getElementById('myImg6').onmouseout = function() {normalImg6()};
+
+                function bigImg6() {
+                document.getElementById('myImg6').style.width='300px';
+                document.getElementById('myImg6').style.height='300px';
+                document.getElementById('myImg6').src='img/photo14.jpg';
+            }
+                function normalImg6() {
+                document.getElementById('myImg6').style.width='300px';
+                document.getElementById('myImg6').style.height='300px';
+                document.getElementById('myImg6').src='img/photo13.jpg';
+            }
+            </script>
+             <button class="bview"><a class="button" href="view7.html"><b>View</b></a></button>
+            </div>
+            <div class="text">PURPLE-BLACK 'D' LOGO WORK HOODIE</div>
+            <div class="text1">$139.00</div>
+        </div>
+
+
+        <div>
+            <div class="gallery">
+                <img id="myImg7" src="img/photo15.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg7').onmouseover = function() {bigImg7()};
+                document.getElementById('myImg7').onmouseout = function() {normalImg7()};
+
+                function bigImg7() {
+                document.getElementById('myImg7').style.width='300px';
+                document.getElementById('myImg7').style.height='300px';
+                document.getElementById('myImg7').src='img/photo16.jpg';
+            }
+                function normalImg7() {
+                document.getElementById('myImg7').style.width='300px';
+                document.getElementById('myImg7').style.height='300px';
+                document.getElementById('myImg7').src='img/photo15.jpg';
+            }
+            </script>
+             <button class="bview"><a class="button" href="view8.html"><b>View</b></a></button>
+            </div>
+            <div class="text">WHITE-SPOT 'D.DESIRABLE' LOGO HOODIE BLACK</div>
+            <div class="text1">$125.00</div>
+        </div>
+    </div><br>
+    
+    <hr>
+    
+    <div class="foot">
+        <div class="bleft">
+        <p>Name:</p>
+        <p>About Us:</p>
+        <p>Email:</p>
+        </div>
+
+        <div class="bright">
+        <p><b>D.DESIRABLE</b></p>
+        <p><b>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</b></p>
+        <p><b>d.desirable@gmail.com</b></p>
+        </div>
+    </div>
+   
+    <div class="footlogo">
+        <img src="img/photo.jpg" width="100px" height="100px">
+    </div><br>
+
+    <div class="request">
+        <p><i><b><span>💌</span>This is only a practice exercise for the web design course, inspired by the 'D.Desirable' website. It is intended exclusively for educational purposes and carries no intention of causing harm to any individual.<span>💌</span></b></i></p>
+    </div>
+
+     <script src="auth.js"></script>
+     <script>
+        (function() {
+            var header = document.querySelector('.header');
+            var toggle = document.querySelector('.nav-toggle');
+            if (toggle && header) {
+                toggle.addEventListener('click', function() {
+                    var isOpen = header.classList.toggle('is-open');
+                    toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+                });
+            }
+
+            // Make Collections dropdown tap-friendly on small screens
+            var collect = document.querySelector('.header .collect');
+            var collectBtn = document.querySelector('.header .collect > a');
+            if (collect && collectBtn) {
+                collectBtn.addEventListener('click', function(e) {
+                    // Only intercept on small screens where menu stacks
+                    if (window.matchMedia('(max-width: 599.98px)').matches) {
+                        e.preventDefault();
+                        collect.classList.toggle('open');
+                    }
+                });
+            }
+        })();
+    </script>
+</body>
+</html>

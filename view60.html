@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D.Desirable</title>
+    <link rel="icon" href="img/photo.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+    <style>
+        /* Base */
+        * { box-sizing: border-box; }
+        body { margin: 0; }
+        img { max-width: 100%; height: auto; display: block; }
+
+        /* Product grid */
+        .images { display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 16px; align-items: start; }
+        .gallery { position: relative; }
+        .bview { margin-top: 8px; }
+        .text, .text1 { text-align: center; }
+
+        /* Videos responsive container */
+        .video12 { display: grid; grid-template-columns: 1fr; gap: 16px; padding: 12px; }
+        .video12 iframe { width: 100%; aspect-ratio: 16 / 9; height: auto; }
+
+        /* Footer */
+        .foot { display: grid; grid-template-columns: 1fr; gap: 8px; padding: 12px; }
+        .foot .bleft, .foot .bright { display: grid; gap: 4px; }
+        .footlogo { display: flex; justify-content: center; }
+        .footlogo img { width: 72px; height: 72px; }
+
+        /* Headings */
+        .head1, .head2 { text-align: center; margin: 12px 0; font-size: clamp(20px, 5vw, 32px); }
+
+        /* Buttons */
+        .bview .button { display: inline-block; padding: 6px 12px; }
+
+        /* Medium screens */
+        @media (min-width: 600px) {
+            .images { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .video12 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .foot { grid-template-columns: 160px 1fr; align-items: start; }
+            .logopng img { width: 80px; height: 80px; }
+        }
+
+        /* Large screens */
+        @media (min-width: 900px) {
+            .images { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+            .header { padding: 12px 24px; }
+            .video12 iframe { height: 315px; }
+            .footlogo img { width: 100px; height: 100px; }
+        }
+
+        /* Small screens navigation moved to style.css */
+    </style>
+</head>
+<body>
+    <div class="header">
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="newarrivals.html">New Arrivals</a></li>
+            <li class="collect">
+                <a href="collection.html" class="collectbtn" >Collections</a>
+                    <div class="collect-content">
+                        <a href="pants.html">Pants</a>
+                        <a href="hoodie.html">Hoodies</a>
+                        <a href="essential.html">Essential</a>
+                        <a href="tshirts.html">T-Shirts</a>
+                        <a href="accessories.html">Accessories</a>
+                        <a href="outerwear.html">Outerwear</a>
+                    </div>
+            </li>
+        </ul>
+
+        <div class="logopng">
+            <img src="img/photo.jpg" width="100px" height="100px">
+        </div>
+
+        <div class="on">
+            <a id="authSignInLink" href="person.html"><span class="material-symbols-outlined">
+            person</span></a>
+            <span id="authGreeting" style="display:none; margin-right:8px;">Hi, <b><span id="authUserName"></span></b></span>
+            <button id="authSignOut" style="display:none; margin-right:8px;">Sign out</button>
+            <a href="search.html"><span class="material-symbols-outlined">
+            search</span></a>
+            <a href="shopingbag.html"><span class="material-symbols-outlined">
+            shopping_bag</span></a>
+        </div>
+    </div>
+
+
+    <div class="viewall">
+        <a target="_blank" href="img/photo119.jpg">
+        <img class="viewimg" src="img/photo119.jpg"></a>
+
+        <a target="_blank" href="img/photo120.jpg">
+        <img class="viewimg" src="img/photo120.jpg"></a>
+        <div class="viewtext">
+            <h2>NO.18 WASHED LOGO AND 'D' LOGO HOODIE BLACK</h2>
+            <h3>$156.00</h3>
+            <p>Shipping calculated at checkout.</p>
+            <hr>
+            
+           <div>
+                <h4>SIZE</h4>
+                <button data-size="XS">XS</button>
+                <button data-size="S">S</button>
+                <button data-size="M">M</button>
+                <button data-size="L">L</button>
+                <button data-size="XL">XL</button>
+            </div>
+            <h4>COLOR</h4>
+            <p>Black</p>
+        </div>
+    </div>
+        <div style="margin: 16px 0;">
+            <label>Quantity</label>
+            <input id="qty" type="number" min="1" value="1" style="width:120px;">
+        </div>
+        <input id="okToCart" type="submit" value="Okay">
+        <a href="cancel60.html"><input type="submit" value="Cancel"></a>
+
+        <script src="cart.js"></script>
+        <script src="product.js"></script>
+         <script src="auth.js"></script>
+         <script>
+            (function() {
+                var header = document.querySelector('.header');
+                var toggle = document.querySelector('.nav-toggle');
+                if (toggle && header) {
+                    toggle.addEventListener('click', function() {
+                        var isOpen = header.classList.toggle('is-open');
+                        toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+                    });
+                }
+    
+                // Make Collections dropdown tap-friendly on small screens
+                var collect = document.querySelector('.header .collect');
+                var collectBtn = document.querySelector('.header .collect > a');
+                if (collect && collectBtn) {
+                    collectBtn.addEventListener('click', function(e) {
+                        // Only intercept on small screens where menu stacks
+                        if (window.matchMedia('(max-width: 599.98px)').matches) {
+                            e.preventDefault();
+                            collect.classList.toggle('open');
+                        }
+                    });
+                }
+            })();
+        </script>
+</body>
+</html>

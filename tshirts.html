@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D.Desirable</title>
+    <link rel="icon" href="img/photo.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+    <style>
+        /* Base */
+        * { box-sizing: border-box; }
+        body { margin: 0; }
+        img { max-width: 100%; height: auto; display: block; }
+
+        /* Product grid */
+        .images { display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 16px; align-items: start; }
+        .gallery { position: relative; }
+        .bview { margin-top: 8px; }
+        .text, .text1 { text-align: center; }
+
+        /* Videos responsive container */
+        .video12 { display: grid; grid-template-columns: 1fr; gap: 16px; padding: 12px; }
+        .video12 iframe { width: 100%; aspect-ratio: 16 / 9; height: auto; }
+
+        /* Footer */
+        .foot { display: grid; grid-template-columns: 1fr; gap: 8px; padding: 12px; }
+        .foot .bleft, .foot .bright { display: grid; gap: 4px; }
+        .footlogo { display: flex; justify-content: center; }
+        .footlogo img { width: 72px; height: 72px; }
+
+        /* Headings */
+        .head1, .head2 { text-align: center; margin: 12px 0; font-size: clamp(20px, 5vw, 32px); }
+
+        /* Buttons */
+        .bview .button { display: inline-block; padding: 6px 12px; }
+
+        /* Medium screens */
+        @media (min-width: 600px) {
+            .images { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .video12 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .foot { grid-template-columns: 160px 1fr; align-items: start; }
+            .logopng img { width: 80px; height: 80px; }
+        }
+
+        /* Large screens */
+        @media (min-width: 900px) {
+            .images { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+            .header { padding: 12px 24px; }
+            .video12 iframe { height: 315px; }
+            .footlogo img { width: 100px; height: 100px; }
+        }
+
+        /* Small screens navigation moved to style.css */
+    </style>
+</head>
+<body>
+    <div class="header">
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="newarrivals.html">New Arrivals</a></li>
+            <li class="collect">
+                <a href="collection.html" class="collectbtn" >Collections</a>
+                    <div class="collect-content">
+                        <a href="pants.html">Pants</a>
+                        <a href="hoodie.html">Hoodies</a>
+                        <a href="essential.html">Essential</a>
+                        <a href="tshirts.html">T-Shirts</a>
+                        <a href="accessories.html">Accessories</a>
+                        <a href="outerwear.html">Outerwear</a>
+                    </div>
+            </li>
+        </ul>
+
+        <div class="logopng">
+            <img src="img/photo.jpg" width="100px" height="100px">
+        </div>
+
+        <div class="on">
+            <a id="authSignInLink" href="person.html"><span class="material-symbols-outlined">
+            person</span></a>
+            <span id="authGreeting" style="display:none; margin-right:8px;">Hi, <b><span id="authUserName"></span></b></span>
+            <button id="authSignOut" style="display:none; margin-right:8px;">Sign out</button>
+            <a href="search.html"><span class="material-symbols-outlined">
+            search</span></a>
+            <a href="shopingbag.html"><span class="material-symbols-outlined">
+            shopping_bag</span></a>
+        </div>
+    </div>
+
+      <div class="allpro">
+        <h1>T-Shirts</h1>
+    </div>
+
+
+
+    <div class="images">
+        <div>
+            <div class="gallery">
+                <img id="myImg8" src="img/photo17.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg8').onmouseover = function() {bigImg8()};
+                document.getElementById('myImg8').onmouseout = function() {normalImg8()};
+
+                function bigImg8() {
+                document.getElementById('myImg8').style.width='300px';
+                document.getElementById('myImg8').style.height='300px';
+                document.getElementById('myImg8').src='img/photo18.jpg';
+            }
+                function normalImg8() {
+                document.getElementById('myImg8').style.width='300px';
+                document.getElementById('myImg8').style.height='300px';
+                document.getElementById('myImg8').src='img/photo17.jpg';
+            }
+            </script>
+            
+            <button class="bview"><a class="button" href="view9.html"><b>View</b></a></button>
+            </div>
+            <div class="text">D.DESIRABLE NY CITY VIBE - 'D' GRAPHIC T-SHIRT BLACK</div>
+            <div class="text1">$64.00</div>
+        </div>
+
+
+        <div>
+            <div class="gallery">
+                <img id="myImg9" src="img/photo19.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg9').onmouseover = function() {bigImg9()};
+                document.getElementById('myImg9').onmouseout = function() {normalImg9()};
+
+                function bigImg9() {
+                document.getElementById('myImg9').style.width='300px';
+                document.getElementById('myImg9').style.height='300px';
+                document.getElementById('myImg9').src='img/photo20.jpg';
+            }
+                function normalImg9() {
+                document.getElementById('myImg9').style.width='300px';
+                document.getElementById('myImg9').style.height='300px';
+                document.getElementById('myImg9').src='img/photo19.jpg';
+            }
+            </script>
+           
+           <button class="bview"><a class="button" href="view10.html"><b>View</b></a></button>
+            </div>
+            <div class="text">D.DESIRABLE NY CITY VIBE - 'D' 4 GRAPHIC T-SHIRT BLACK</div>
+            <div class="text1">$64.00</div>
+        </div>
+
+
+        <div>
+            <div class="gallery">
+                <img id="myImg10" src="img/photo21.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg10').onmouseover = function() {bigImg10()};
+                document.getElementById('myImg10').onmouseout = function() {normalImg10()};
+
+                function bigImg10() {
+                document.getElementById('myImg10').style.width='300px';
+                document.getElementById('myImg10').style.height='300px';
+                document.getElementById('myImg10').src='img/photo22.jpg';
+            }
+                function normalImg10() {
+                document.getElementById('myImg10').style.width='300px';
+                document.getElementById('myImg10').style.height='300px';
+                document.getElementById('myImg10').src='img/photo21.jpg';
+            }
+            </script>
+            
+            <button class="bview"><a class="button" href="view11.html"><b>View</b></a></button>
+            </div>
+            <div class="text">D.DESIRABLE NY CITY VIBE - 'D' 4 GRAPHIC T-SHIRT WHITE</div>
+            <div class="text1">$64.00</div>
+        </div>
+
+
+        <div>
+            <div class="gallery">
+                <img id="myImg11" src="img/photo23.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg11').onmouseover = function() {bigImg11()};
+                document.getElementById('myImg11').onmouseout = function() {normalImg11()};
+
+                function bigImg11() {
+                document.getElementById('myImg11').style.width='300px';
+                document.getElementById('myImg11').style.height='300px';
+                document.getElementById('myImg11').src='img/photo24.jpg';
+            }
+                function normalImg11() {
+                document.getElementById('myImg11').style.width='300px';
+                document.getElementById('myImg11').style.height='300px';
+                document.getElementById('myImg11').src='img/photo23.jpg';
+            }
+            </script>
+            
+            <button class="bview"><a class="button" href="view12.html"><b>View</b></a></button>
+            </div>
+            <div class="text">D.DESIRABLE 'D' LOGO SPORT T-SHIRT BLACK</div>
+            <div class="text1">$60.00</div>
+        </div>
+
+
+        <div>
+            <div class="gallery">
+                <img id="myImg25" src="img/photo51.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg25').onmouseover = function() {bigImg25()};
+                document.getElementById('myImg25').onmouseout = function() {normalImg25()};
+
+                function bigImg25() {
+                document.getElementById('myImg25').style.width='300px';
+                document.getElementById('myImg25').style.height='300px';
+                document.getElementById('myImg25').src='img/photo52.jpg';
+            }
+                function normalImg25() {
+                document.getElementById('myImg25').style.width='300px';
+                document.getElementById('myImg25').style.height='300px';
+                document.getElementById('myImg25').src='img/photo51.jpg';
+            }
+            </script>
+            
+            <button class="bview"><a class="button" href="view26.html"><b>View</b></a></button>
+            </div>
+            <div class="text">NY CITY VIBE - BASKETBALL FLAME GRAPHIC T-SHIRT WHITE</div>
+            <div class="text1">$64.00</div>
+        </div>
+
+
+        <div>
+            <div class="gallery">
+                <img id="myImg26" src="img/photo53.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg26').onmouseover = function() {bigImg26()};
+                document.getElementById('myImg26').onmouseout = function() {normalImg26()};
+
+                function bigImg26() {
+                document.getElementById('myImg26').style.width='300px';
+                document.getElementById('myImg26').style.height='300px';
+                document.getElementById('myImg26').src='img/photo54.jpg';
+            }
+                function normalImg26() {
+                document.getElementById('myImg26').style.width='300px';
+                document.getElementById('myImg26').style.height='300px';
+                document.getElementById('myImg26').src='img/photo53.jpg';
+            }
+            </script>
+            
+            <button class="bview"><a class="button" href="view27.html"><b>View</b></a></button>
+            </div>
+            <div class="text">NY CITY VIBE - BASKETBALL FLAME GRAPHIC T-SHIRT BLACK</div>
+            <div class="text1">$64.00</div>
+        </div>
+
+
+        <div>
+            <div class="gallery">
+                <img id="myImg27" src="img/photo55.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg27').onmouseover = function() {bigImg27()};
+                document.getElementById('myImg27').onmouseout = function() {normalImg27()};
+
+                function bigImg27() {
+                document.getElementById('myImg27').style.width='300px';
+                document.getElementById('myImg27').style.height='300px';
+                document.getElementById('myImg27').src='img/photo56.jpg';
+            }
+                function normalImg27() {
+                document.getElementById('myImg27').style.width='300px';
+                document.getElementById('myImg27').style.height='300px';
+                document.getElementById('myImg27').src='img/photo55.jpg';
+            }
+            </script>
+            
+            <button class="bview"><a class="button" href="view28.html"><b>View</b></a></button>
+            </div>
+            <div class="text">HOLIDAY VIBE BLOCK SPORTS LONG-SLEEVE T-SHIRT BLACK</div>
+            <div class="text1">$90.00</div>
+        </div>
+
+
+         <div>
+            <div class="gallery">
+                <img id="myImg12" src="img/photo25.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg12').onmouseover = function() {bigImg12()};
+                document.getElementById('myImg12').onmouseout = function() {normalImg12()};
+
+                function bigImg12() {
+                document.getElementById('myImg12').style.width='300px';
+                document.getElementById('myImg12').style.height='300px';
+                document.getElementById('myImg12').src='img/photo26.jpg';
+            }
+                function normalImg12() {
+                document.getElementById('myImg12').style.width='300px';
+                document.getElementById('myImg12').style.height='300px';
+                document.getElementById('myImg12').src='img/photo25.jpg';
+            }
+            </script>
+           
+            <button class="bview"><a class="button" href="view13.html"><b>View</b></a></button>
+            </div>
+            <div class="text">HOLIDAY VIBE BLOCK SPORTS LONG-SLEEVE T-SHIRT PINK</div>
+            <div class="text1">$90.00</div>
+        </div>
+
+
+         <div>
+            <div class="gallery">
+                <img id="myImg62" src="img/photo125.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg62').onmouseover = function() {bigImg62()};
+                document.getElementById('myImg62').onmouseout = function() {normalImg62()};
+
+                function bigImg62() {
+                document.getElementById('myImg62').style.width='300px';
+                document.getElementById('myImg62').style.height='300px';
+                document.getElementById('myImg62').src='img/photo126.jpg';
+            }
+                function normalImg62() {
+                document.getElementById('myImg62').style.width='300px';
+                document.getElementById('myImg62').style.height='300px';
+                document.getElementById('myImg62').src='img/photo125.jpg';
+            }
+            </script>
+           
+            <button class="bview"><a class="button" href="view63.html"><b>View</b></a></button>
+            </div>
+            <div class="text">VINTAGE DOUBLE-PLAID SHORT-SLEEVE SHIRT</div>
+            <div class="text1">$130.00</div>
+        </div>
+
+
+         <div>
+            <div class="gallery">
+                <img id="myImg63" src="img/photo127.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg63').onmouseover = function() {bigImg63()};
+                document.getElementById('myImg63').onmouseout = function() {normalImg63()};
+
+                function bigImg63() {
+                document.getElementById('myImg63').style.width='300px';
+                document.getElementById('myImg63').style.height='300px';
+                document.getElementById('myImg63').src='img/photo128.jpg';
+            }
+                function normalImg63() {
+                document.getElementById('myImg63').style.width='300px';
+                document.getElementById('myImg63').style.height='300px';
+                document.getElementById('myImg63').src='img/photo127.jpg';
+            }
+            </script>
+           
+            <button class="bview"><a class="button" href="view64.html"><b>View</b></a></button>
+            </div>
+            <div class="text">DOUBLE-D LOGO PRINT BRUSHED PLAID SHIRT BLACK</div>
+            <div class="text1">$190.00</div>
+        </div>
+
+
+        <div>
+            <div class="gallery">
+                <img id="myImg64" src="img/photo129.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg64').onmouseover = function() {bigImg64()};
+                document.getElementById('myImg64').onmouseout = function() {normalImg64()};
+
+                function bigImg64() {
+                document.getElementById('myImg64').style.width='300px';
+                document.getElementById('myImg64').style.height='300px';
+                document.getElementById('myImg64').src='img/photo130.jpg';
+            }
+                function normalImg64() {
+                document.getElementById('myImg64').style.width='300px';
+                document.getElementById('myImg64').style.height='300px';
+                document.getElementById('myImg64').src='img/photo129.jpg';
+            }
+            </script>
+           
+            <button class="bview"><a class="button" href="view65.html"><b>View</b></a></button>
+            </div>
+            <div class="text">DOUBLE-D LOGO PRINT BRUSHED PLAID SHIRT BLUE</div>
+            <div class="text1">$190.00</div>
+        </div>
+
+
+        <div>
+            <div class="gallery">
+                <img id="myImg65" src="img/photo131.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg65').onmouseover = function() {bigImg65()};
+                document.getElementById('myImg65').onmouseout = function() {normalImg65()};
+
+                function bigImg65() {
+                document.getElementById('myImg65').style.width='300px';
+                document.getElementById('myImg65').style.height='300px';
+                document.getElementById('myImg65').src='img/photo132.jpg';
+            }
+                function normalImg65() {
+                document.getElementById('myImg65').style.width='300px';
+                document.getElementById('myImg65').style.height='300px';
+                document.getElementById('myImg65').src='img/photo131.jpg';
+            }
+            </script>
+           
+            <button class="bview"><a class="button" href="view66.html"><b>View</b></a></button>
+            </div>
+            <div class="text">WOMEN'S NEON LINE LOGO PRINT LONG-SLEEVE T-SHIRT</div>
+            <div class="text1">$78.00</div>
+        </div>
+
+
+        <div>
+            <div class="gallery">
+                <img id="myImg66" src="img/photo133.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg66').onmouseover = function() {bigImg66()};
+                document.getElementById('myImg66').onmouseout = function() {normalImg66()};
+
+                function bigImg66() {
+                document.getElementById('myImg66').style.width='300px';
+                document.getElementById('myImg66').style.height='300px';
+                document.getElementById('myImg66').src='img/photo134.jpg';
+            }
+                function normalImg66() {
+                document.getElementById('myImg66').style.width='300px';
+                document.getElementById('myImg66').style.height='300px';
+                document.getElementById('myImg66').src='img/photo133.jpg';
+            }
+            </script>
+           
+            <button class="bview"><a class="button" href="view67.html"><b>View</b></a></button>
+            </div>
+            <div class="text">CRACK BASKETBALL LOGO PRINT LONG-SLEEVE T-SHIRT</div>
+            <div class="text1">$91.00</div>
+        </div>
+
+
+        <div>
+            <div class="gallery">
+                <img id="myImg67" src="img/photo135.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg67').onmouseover = function() {bigImg67()};
+                document.getElementById('myImg67').onmouseout = function() {normalImg67()};
+
+                function bigImg67() {
+                document.getElementById('myImg67').style.width='300px';
+                document.getElementById('myImg67').style.height='300px';
+                document.getElementById('myImg67').src='img/photo136.jpg';
+            }
+                function normalImg67() {
+                document.getElementById('myImg67').style.width='300px';
+                document.getElementById('myImg67').style.height='300px';
+                document.getElementById('myImg67').src='img/photo135.jpg';
+            }
+            </script>
+           
+            <button class="bview"><a class="button" href="view68.html"><b>View</b></a></button>
+            </div>
+            <div class="text">CRACK BASKETBALL LOGO PRINT LONG-SLEEVE T-SHIRT</div>
+            <div class="text1">$91.00</div>
+        </div>
+
+
+        <div>
+            <div class="gallery">
+                <img id="myImg68" src="img/photo137.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg68').onmouseover = function() {bigImg68()};
+                document.getElementById('myImg68').onmouseout = function() {normalImg68()};
+
+                function bigImg68() {
+                document.getElementById('myImg68').style.width='300px';
+                document.getElementById('myImg68').style.height='300px';
+                document.getElementById('myImg68').src='img/photo138.jpg';
+            }
+                function normalImg68() {
+                document.getElementById('myImg68').style.width='300px';
+                document.getElementById('myImg68').style.height='300px';
+                document.getElementById('myImg68').src='img/photo137.jpg';
+            }
+            </script>
+           
+            <button class="bview"><a class="button" href="view69.html"><b>View</b></a></button>
+            </div>
+            <div class="text"> FLAME CRACK PATTERN LONG-SLEEVE T-SHIRT</div>
+            <div class="text1">$91.00</div>
+        </div>
+
+
+        <div>
+            <div class="gallery">
+                <img id="myImg69" src="img/photo139.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg69').onmouseover = function() {bigImg69()};
+                document.getElementById('myImg69').onmouseout = function() {normalImg69()};
+
+                function bigImg69() {
+                document.getElementById('myImg69').style.width='300px';
+                document.getElementById('myImg69').style.height='300px';
+                document.getElementById('myImg69').src='img/photo140.jpg';
+            }
+                function normalImg69() {
+                document.getElementById('myImg69').style.width='300px';
+                document.getElementById('myImg69').style.height='300px';
+                document.getElementById('myImg69').src='img/photo139.jpg';
+            }
+            </script>
+           
+            <button class="bview"><a class="button" href="view70.html"><b>View</b></a></button>
+            </div>
+            <div class="text"> FLAME CRACK PATTERN LONG-SLEEVE T-SHIRT</div>
+            <div class="text1">$91.00</div>
+        </div>
+
+
+        <div>
+            <div class="gallery">
+                <img id="myImg70" src="img/photo141.jpg" width="300px" height="300px">
+
+            <script>
+                document.getElementById('myImg70').onmouseover = function() {bigImg70()};
+                document.getElementById('myImg70').onmouseout = function() {normalImg70()};
+
+                function bigImg70() {
+                document.getElementById('myImg70').style.width='300px';
+                document.getElementById('myImg70').style.height='300px';
+                document.getElementById('myImg70').src='img/photo142.jpg';
+            }
+                function normalImg70() {
+                document.getElementById('myImg70').style.width='300px';
+                document.getElementById('myImg70').style.height='300px';
+                document.getElementById('myImg70').src='img/photo141.jpg';
+            }
+            </script>
+           
+            <button class="bview"><a class="button" href="view71.html"><b>View</b></a></button>
+            </div>
+            <div class="text">WOMEN'S CUFFED INFLATED PRINT T-SHIRT</div>
+            <div class="text1">$65.00</div>
+        </div>
+    </div><br> 
+    
+    <hr>
+
+    <div class="foot">
+        <div class="bleft">
+        <p>Name:</p>
+        <p>About Us:</p>
+        <p>Email:</p>
+        </div>
+
+        <div class="bright">
+        <p><b>D.DESIRABLE</b></p>
+        <p><b>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</b></p>
+        <p><b>d.desirable@gmail.com</b></p>
+        </div>
+    </div>
+   
+    <div class="footlogo">
+        <img src="img/photo.jpg" width="100px" height="100px">
+    </div><br>
+
+    <div class="request">
+        <p><i><b><span>💌</span>This is only a practice exercise for the web design course, inspired by the 'D.Desirable' website. It is intended exclusively for educational purposes and carries no intention of causing harm to any individual.<span>💌</span></b></i></p>
+    </div>
+
+    <script src="auth.js"></script>
+    <script>
+        (function() {
+            var header = document.querySelector('.header');
+            var toggle = document.querySelector('.nav-toggle');
+            if (toggle && header) {
+                toggle.addEventListener('click', function() {
+                    var isOpen = header.classList.toggle('is-open');
+                    toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+                });
+            }
+
+            // Make Collections dropdown tap-friendly on small screens
+            var collect = document.querySelector('.header .collect');
+            var collectBtn = document.querySelector('.header .collect > a');
+            if (collect && collectBtn) {
+                collectBtn.addEventListener('click', function(e) {
+                    // Only intercept on small screens where menu stacks
+                    if (window.matchMedia('(max-width: 599.98px)').matches) {
+                        e.preventDefault();
+                        collect.classList.toggle('open');
+                    }
+                });
+            }
+        })();
+    </script>
+</body>
+</html>

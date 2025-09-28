@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>D.Desirable</title>
+	<link rel="icon" href="img/photo.jpg">
+	<link rel="stylesheet" href="style.css">
+	<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body>
+	<div class="containerform">
+		<div class="mid">
+			<div class="logopng">
+				<img src="img/photo.jpg" width="80px" height="80px">
+			</div>
+
+			<div class="sign">
+				<h1>Sign Up</h1>
+				<p>Create your account</p>
+			</div>
+
+			<form id="signupForm">
+				<label>Full Name</label>
+				<input id="signupName" type="text" placeholder="Jane Doe">
+				<label>Email</label>
+				<input id="signupEmail" type="email" placeholder="jane@example.com">
+				<label>Password</label>
+				<input id="signupPassword" type="password" placeholder="Minimum 6 characters">
+				<label>Confirm Password</label>
+				<input id="signupConfirm" type="password">
+				<label>Address</label>
+				<input id="signupConfirm" type="text">
+				<label>Phone</label>
+				<input id="signupConfirm" type="text">
+
+				<input id="signupTerms" type="checkbox">
+				<span>I agree to the Terms</span>
+
+				<input type="submit" value="Create Account">
+				<p class="already">Already have an account? <a href="person.html">Sign In</a></p>
+				
+			</form>
+		</div>
+	</div>
+
+	<script src="auth.js"></script>
+	<script>
+		if (document.getElementById('signupForm')) {
+			document.getElementById('signupForm').addEventListener('submit', handleSignupSubmit);
+		}
+	</script>
+</body>
+</html>
+
